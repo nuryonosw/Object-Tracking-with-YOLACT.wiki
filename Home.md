@@ -17,3 +17,6 @@ Welcome to the Object-Tracking-with-YOLACT wiki!
 `conda activate yolact`
 
 `rosrun yolact_ROS eval_ROS.py --trained_model=src/yolact_ROS/src/weights/yolact_resnet50_54_800000.pth --score_threshold=0.5 --top_k=15 --image=depth`
+
+
+`pip install -U labelme`
